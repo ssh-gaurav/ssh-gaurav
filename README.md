@@ -25,6 +25,12 @@ I turn ideas into working products, from research assistants to real-time tools.
 
 I'm **Gaurav Singh Rajawat**, studying Artificial Intelligence and Machine Learning at **Madhav Institute of Science and Technology, Gwalior**. I build AI research tools, machine learning experiments, and full-stack applications. I enjoy connecting practical interfaces with reliable backend systems, and I practice data structures and algorithms in C++.
 
+## What I build
+
+- **AI-assisted research:** agent workflows that search, read, and synthesize information.
+- **Real-time applications:** interfaces and APIs for teams working with live data.
+- **Applied machine learning:** experiments in classification, sequence recognition, and model evaluation.
+
 ## Featured work
 
 | Project | What I built | Stack |
@@ -34,9 +40,13 @@ I'm **Gaurav Singh Rajawat**, studying Artificial Intelligence and Machine Learn
 | [🤟 Indian Sign Language Translator](https://github.com/ssh-gaurav/Indian-Sign-Language-Translator) | Sign recognition pipeline using hand landmarks and an LSTM model | Python · MediaPipe · OpenCV · LSTM |
 | [🔐 Schnorr Digital Signatures](https://github.com/ssh-gaurav/Schnorr_Digital_Signature) | Key generation, signing, and verification with modular arithmetic | SageMath · Python · Jupyter |
 
-## Tools I work with
+## Toolbox
 
-Python · C++ · TypeScript · React · Next.js · FastAPI · PostgreSQL · LangChain · scikit-learn · Git
+**Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Web & APIs** &nbsp; ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Data & AI** &nbsp; ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
 ---
 
